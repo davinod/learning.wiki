@@ -1,6 +1,5 @@
-Welcome to the learning wiki!
+# Welcome to the learning wiki!
 
 
-Installing Linkchecker in AWS EC2:
-http://www.techrepublic.com/article/testing-web-links-with-linkchecker-for-linux/
+[Continuous Integration Setup](https://github.com/davinod/learning/wiki/Continuous-Integrations-Setup)
 
